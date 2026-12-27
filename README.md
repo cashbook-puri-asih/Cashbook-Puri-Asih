@@ -44,7 +44,7 @@ Sistem memiliki dua peran pengguna:
 | Atribut | Detail |
 |---------|--------|
 | **Nama Project** | Puri Asih Cashbook |
-| **Repository** | [github.com/Kepin-vyn/Puri-Asih-Cashbook](https://github.com/Kepin-vyn/Puri-Asih-Cashbook) |
+| **Repository** | [github.com/Kepin-vyn/Puri-Asih-Cashbook]([https://github.com/Kepin-vyn/Puri-Asih-Cashbook](https://github.com/cashbook-puri-asih/Cashbook-Puri-Asih.git)) |
 | **Backend** | Laravel 11 (PHP 8.2) |
 | **Frontend** | React.js 18 + TanStack Query + Vite |
 | **Database** | PostgreSQL (Neon Serverless) |
