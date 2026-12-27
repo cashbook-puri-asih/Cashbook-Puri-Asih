@@ -58,13 +58,12 @@ Sistem memiliki dua peran pengguna:
 
 ## 3. Anggota Kelompok dan Kontribusi
 
-| Nama | NIM | Peran | Fitur yang Dikerjakan | Link Video |
-|------|-----|-------|-----------------------|------------|
-| Arefcy Theneven Saban | 42430002 | Frontend Developer | UI Login, Activity Log Audit Trail, Dashboard & Handover Enhancements | [▶ Tonton](https://youtu.be/W_PJZfmpEuE) |
-| I Made Obi Pranata | 42430003 | Backend Developer | API Authentication (Sanctum), Tarif Kamar Otomatis, PDF Generation, Security Hardening | [▶ Tonton](https://youtu.be/o3iyP4QQUVM?si=Tdy9W3xGHwNIeqn9) |
-| Gabriel Jehuda Tamedo | 42430007 | Frontend Developer | UI Shift Report & Handover, Monthly Report, Penggajian, Jadwal Shift Mingguan, ShiftContext, dateFormatter | [▶ Tonton](https://youtu.be/Js3LiPeyvqw) |
-| Rosan Kelvino Andre | 42430025 | Backend Developer | API Shift Report & Handover, Monthly Report, Notifikasi, User Management, Otomasi KAS Reservasi | [▶ Tonton](https://youtu.be/DzgDMPAacm0) |
-| Cevyn Eduard Imanuel Dapa Talu | 42430055 | Fullstack + Database + PM | Setup Project, API Core (KAS/Pengeluaran/Reservasi/Deposit/Absensi/Penggajian), UI Dashboard, Reservasi, Deposit, Pengeluaran, FO Management | [▶ Tonton](https://youtu.be/dOkOfQarpBk) |
+| Nama | NIM | Peran | Fitur yang Dikerjakan |
+|------|-----|-------|-----------------------|
+| I Made Obi Pranata | 42430003 | Backend Developer | API Authentication (Sanctum), Tarif Kamar Otomatis, PDF Generation, Security Hardening |
+| Gabriel Jehuda Tamedo | 42430007 | Frontend Developer | UI Shift Report & Handover, Monthly Report, Penggajian, Jadwal Shift Mingguan, ShiftContext, dateFormatter |
+| Rosan Kelvino Andre | 42430025 | Backend Developer | API Shift Report & Handover, Monthly Report, Notifikasi, User Management, Otomasi KAS Reservasi |
+| Cevyn Eduard Imanuel Dapa Talu | 42430055 | Fullstack + Database + PM | Setup Project, API Core (KAS/Pengeluaran/Reservasi/Deposit/Absensi/Penggajian), UI Dashboard, Reservasi, Deposit, Pengeluaran, FO Management |
 
 ---
 
@@ -725,15 +724,13 @@ style: terapkan design system baru bergaya minimalis pada seluruh komponen front
 
 ## 14. Dokumentasi Video Individu
 
-| Nama | NIM | Role | Link Video |
-|------|-----|------|------------|
-| Arefcy Theneven Saban | 42430002 | Frontend Developer | [▶ Tonton](https://youtu.be/W_PJZfmpEuE) |
-| I Made Obi Pranata | 42430003 | Backend Developer | [▶ Tonton](https://youtu.be/o3iyP4QQUVM?si=Tdy9W3xGHwNIeqn9) |
-| Gabriel Jehuda Tamedo | 42430007 | Frontend Developer | [▶ Tonton](https://youtu.be/Js3LiPeyvqw) |
-| Rosan Kelvino Andre | 42430025 | Backend Developer | [▶ Tonton](https://youtu.be/DzgDMPAacm0) |
-| Cevyn Eduard Imanuel Dapa Talu | 42430055 | Fullstack + PM | [▶ Tonton](https://youtu.be/dOkOfQarpBk) |
+| Nama | NIM | Role |
+|------|-----|------|
+| I Made Obi Pranata | 42430003 | Backend Developer |
+| Gabriel Jehuda Tamedo | 42430007 | Frontend Developer |
+| Rosan Kelvino Andre | 42430025 | Backend Developer |
+| Cevyn Eduard Imanuel Dapa Talu | 42430055 | Fullstack + PM |
 
-> Setiap video menampilkan wajah (webcam) + layar (screencast), mencakup: commit history, branch feature, Pull Request, demo kode, arsitektur, design pattern, dan pembuktian linter.
 
 ---
 
